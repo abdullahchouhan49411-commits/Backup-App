@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Backup App</string>
+    <string name="app_title">Backup App</string>
+    <string name="notes_hint">Write your notes here...</string>
+    <string name="backup_now">Backup Now</string>
+    <string name="daily_backup">Enable Daily Backup</string>
+    <string name="backup_waiting">Backup Status: Waiting</string>
+    <string name="file_not_created">Backup file: Not created yet</string>
+</resources>
